@@ -153,7 +153,7 @@ export async function signInWithPi(): Promise<
         reason: "verify-failed",
         message:
           (data as { error?: string }).error ??
-          "Pi sign-in could not be verified on the server. The Pi Server API Key is not configured yet.",
+          "Pi could not verify this sign-in. Please try signing in again.",
       };
     }
     const data = (await res.json()) as { uid: string; username: string };
